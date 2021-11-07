@@ -6,9 +6,9 @@ Yes it is.
 
 Unfortunately, not at the moment. As ARV has East Scarp as a dependency, which is not currently playable on Stardew Valley 1.4 or lower. Once android updates to 1.5, it should become compatible.
 
-##**Is ARV compatible with Immersive Shane / Shane in general?**
+## Is ARV compatible with Immersive Shane / Shane in general?
 
-Sterling's story involves Shane quite a bit. It is unfortunately not designed with them being playable side by side. The most organic way to experience the story would be to max out Sterling first, followed by Shane. Otherwise, his story might not make much sense. Either that, or we might have to suspend our disbelief a little ✨
+Sterling's story involves Shane quite a bit. It is unfortunately not designed with them being playable side by side. The most organic way to experience the story would be to max out Sterling first, followed by Shane. Otherwise, his story might not make much sense. Either that, or I'll have to ask to suspend your disbelief 🙏
 
 ## Is ARV compatible with x Mod?
 
