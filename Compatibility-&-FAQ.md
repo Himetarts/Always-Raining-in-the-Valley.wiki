@@ -24,7 +24,7 @@ Mia and Henry are currently antisocial NPCs until their marriageable release (Mi
 
 ## Sterling's patio isn't loading!
 
-Sterling doesn't have a custom patio as if _yet._ But soon!
+Sterling doesn't have a custom patio as of _yet._ But soon!
 
 ## I have a Max inside the house and a Max outside the house!
 
