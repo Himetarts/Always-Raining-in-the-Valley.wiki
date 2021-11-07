@@ -13,3 +13,20 @@ Sterling's story involves Shane quite a bit. It is unfortunately not designed wi
 ## Is ARV compatible with x Mod?
 
 Should be! But there are quite a lot of mods out there so please be sure to let me know if there's something ARV is incompatible with.
+
+
+***
+# FAQ
+
+## Why can't I gift anything to Mia or Henry?
+
+Mia and Henry are currently antisocial NPCs until their marriageable release (Mia is next). This means they don't appear in your social tab, don't count towards perfection, and you can't gift them anything or accumulate hearts with them. 
+
+## Sterling's patio isn't loading!
+
+Sterling doesn't have a custom patio as if _yet._ But soon!
+
+## I have a Max inside the house and a Max outside the house!
+
+Max fast as fuck boys.
+(There will be a full CC overhaul update where I fix this and give Max a more dynamic schedule soon. You'll also be able to take him on walks!)
