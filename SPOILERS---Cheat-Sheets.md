@@ -18,7 +18,6 @@
 
 ## How to Obtain ARV Recipes
 **Bear Pancakes:** Mia's 2 heart gift, sends you the recipe in the mail.
-
 **Morning Cat Toast:** Mia 4 hearts gift, mail.
 **Crab Croissant:** Mia 8 hearts, mail.
 **Froggy Burger:** Earn 75,000 coins.
