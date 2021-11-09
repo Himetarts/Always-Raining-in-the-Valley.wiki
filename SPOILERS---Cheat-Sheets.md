@@ -20,21 +20,12 @@
 **Bear Pancakes:** Mia's 2 heart gift, sends you the recipe in the mail.
 
 **Morning Cat Toast:** Mia 4 hearts gift, mail.
-
 **Crab Croissant:** Mia 8 hearts, mail.
-
 **Froggy Burger:** Earn 75,000 coins.
-
 **Owl Rice Crisp:** Mia Y2 summer gift, mail.
-
 **Plain Croissant:** Henry's 4 heart gift, recipe in the mail.
-
 **Scalloped Potatoes:** Henry, 6 heart recipe in the mail.
-
 **Kitty Muffin:** Sterling 8 heart gift, after you've seen final platonic event.
-
 **Bear Muffin:** Earn 250,000 coins.
-
 **Berry Parfait:** Sterling summer, 4 hearts
-
 **Berry Delight:** Reach 8 hearts with the entire ARV crew.
