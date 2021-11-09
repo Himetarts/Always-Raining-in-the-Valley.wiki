@@ -2,7 +2,9 @@
 **Please note that everything under this page can be considered SPOILERS. Read at your own discretion.**
 
 **Birthday:** Summer 15.
-
+**Loves:** Strange Bun, Bear Pancakes, Blueberry Tart & Secret Loves
+**Likes:** Beer, Blackberries
+**Hates:** Cranberries (Allergic!)
 
 ## Heart events
 * **0 Hearts:** Town | _7pm - 12am_ | Triggers the first time you talk to him.
