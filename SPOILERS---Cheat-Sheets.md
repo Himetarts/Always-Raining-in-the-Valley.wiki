@@ -5,6 +5,7 @@
 **Loves:** Strange Bun, Bear Pancakes, Blueberry Tart & Secret Loves<br>
 **Likes:** Beer, Blackberries<br>
 **Hates:** Cranberries (Allergic!)<br>
+**NOTE:** His gift preferences change at different stages of your relationship wth him. These are only the initial ones! <br>
 
 ## Heart events
 * **0 Hearts:** Town | _7pm - 12am_ | Triggers the first time you talk to him.
