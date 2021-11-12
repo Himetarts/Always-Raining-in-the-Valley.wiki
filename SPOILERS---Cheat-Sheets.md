@@ -1,4 +1,4 @@
-### Sterling Cooper
+## Sterling Cooper
 **Please note that everything under this page can be considered SPOILERS. Read at your own discretion.**
 
 **Birthday:** Summer 15.<br>
