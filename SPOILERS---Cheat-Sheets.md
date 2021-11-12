@@ -2,7 +2,7 @@
 **Please note that everything under this page can be considered SPOILERS. Read at your own discretion.**
 
 **Birthday:** Summer 15.<br>
-**Loves:** Strange Bun, Bear Pancakes, Blueberry Tart & Secret Loves<br>
+**Loves:** Strange Bun, Bear Pancakes, Blueberry Tart, Field Snack & Secret Loves<br>
 **Likes:** Beer, Blackberries<br>
 **Hates:** Cranberries (Allergic!)<br>
 **NOTE:** His gift preferences change at different stages of your relationship wth him. These are only the initial ones! <br>
