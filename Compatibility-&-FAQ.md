@@ -22,6 +22,10 @@ Should be! But there are quite a lot of mods out there so please be sure to let 
 
 Mia and Henry are currently antisocial NPCs until their marriageable release (Mia is next). This means they don't appear in your social tab, don't count towards perfection, and you can't gift them anything or accumulate hearts with them. 
 
+## Why can't I see the ARV house?
+
+You probably have the ES' Wilderness patch on. Go to East Scarp's configuration and turn "Forest" to false.
+
 ## Sterling's patio isn't loading!
 
 Sterling doesn't have a custom patio as of _yet._ But soon!
