@@ -26,6 +26,10 @@ Mia and Henry are currently antisocial NPCs until their marriageable release (Mi
 
 You probably have the ES' Wilderness patch on. Go to East Scarp's configuration and turn "Forest" to false.
 
+## I only talked to Sterling once and I got an event. Is this normal?
+
+Yes it is! That's Sterling event 0.
+
 ## Sterling's patio isn't loading!
 
 Sterling doesn't have a custom patio as of _yet._ But soon!
