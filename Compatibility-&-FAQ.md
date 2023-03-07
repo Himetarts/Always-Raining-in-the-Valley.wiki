@@ -77,3 +77,5 @@ He's 6'2"/182.8cm
 ## Where did Sterling go after the breakdown? 
 
 He disappears for a day and then he is back home until the next event.
+
+Thank you to Aurey for compiling these questions and answers for me!
