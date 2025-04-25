@@ -4,7 +4,7 @@ Yes it is.
 
 ## Is ARV playable in Android?
 
-Unfortunately, not at the moment. As ARV has East Scarp as a dependency, which is not currently playable on Stardew Valley 1.4 or lower. Once android updates to 1.5, it should become compatible.
+Unfortunately, not at the moment. 
 
 ## Is ARV compatible with Immersive Shane / Shane in general?
 
